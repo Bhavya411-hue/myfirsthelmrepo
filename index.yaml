@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  bus:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-01-21T01:30:55.397129715Z"
+    description: A Helm chart for Kubernetes
+    digest: a5cddb96d4e8a54bae6d90179b7026899c288a74f44bf2d4d99ff7750c0f4ac7
+    name: bus
+    type: application
+    urls:
+    - bus-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-01-21T01:30:55.396698229Z"
